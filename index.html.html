@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>I Love You Too Virus ❤️</title>
+
+<style>
+body{
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+    width:350px;
+}
+
+/* BUTTON */
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:25px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff1f4b;
+}
+
+/* ENVELOPE */
+.envelope{
+    font-size:90px;
+    cursor:pointer;
+    animation: float 1.5s infinite;
+    transition:0.3s;
+}
+
+.envelope:hover{
+    transform:scale(1.2);
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* HEART */
+.heart{
+    font-size:60px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+/* MESSAGE POP ANIMATION */
+.message{
+    animation: pop 0.8s ease-in-out;
+}
+
+@keyframes pop{
+    0%{transform:scale(0.3); opacity:0;}
+    100%{transform:scale(1); opacity:1;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="card">
+    <h1>Would you like to continue?</h1>
+    <button onclick="yesPage()">Yes ❤️</button>
+    <button onclick="noPage()">No 💔</button>
+</div>
+
+<!-- PAGE 2 ENVELOPE -->
+<div id="page2" class="card" style="display:none;">
+    <div class="envelope" onclick="openLetter()">💌</div>
+    <p>Click the envelope...</p>
+</div>
+
+<!-- PAGE 3 MESSAGE -->
+<div id="page3" class="card message" style="display:none;">
+    <div class="heart">❤️</div>
+    <h1>Hi Babyy Eliie koo!</h1>
+    <p>I hope you know how much i love you, I have nothing to say anything because I am new to this type of code, program, or site, i'm just trying to create this to make you happy and to explore our codeblocks or the application we we're going to use in our Computer Programming !</p>
+    <p>I Love You Soo Much Baby ko!  💖</p>
+    <p>From: Nath-Nath  💖</p>
+</div>
+
+<!-- PAGE 4 NO -->
+<div id="page4" class="card" style="display:none;">
+    <h1>You should click YES 😤</h1>
+    <button onclick="back()">Back</button>
+</div>
+
+<script>
+
+function yesPage(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="block";
+}
+
+function openLetter(){
+    document.getElementById("page2").style.display="none";
+    document.getElementById("page3").style.display="block";
+}
+
+function noPage(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page4").style.display="block";
+}
+
+function back(){
+    document.getElementById("page4").style.display="none";
+    document.getElementById("page1").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
